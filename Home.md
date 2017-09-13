@@ -1,1 +1,1 @@
-The commands for this bot are documented on [the repo this bot is used for.](https://github.com/Pugabyte/BearNation/wiki)
+The commands for this bot are documented on [the repo this bot is used for.](https://github.com/Pugabyte/BearNation/wiki#usage)
